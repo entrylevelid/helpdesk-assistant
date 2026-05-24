@@ -1,0 +1,53 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+backend/venv/
+backend/env/
+venv/
+env/
+
+# ─── Environment & Secrets ────────────────────────────────────────────────────
+.env
+backend/.env
+*.env
+
+# ─── Database & Vector Store ──────────────────────────────────────────────────
+backend/chroma_db/
+backend/chat_history.db
+*.db
+*.sqlite3
+
+# ─── Knowledge Base (dokumen internal, jangan diupload) ───────────────────────
+backend/knowledge_base/
+
+# ─── Generated files ──────────────────────────────────────────────────────────
+backend/generate_kb.py
+
+# ─── Node.js ──────────────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+
+# ─── Project-specific ────────────────────────────────────────────────────────
+session.txt
+helpdesk_assistant_ai_prd_.md
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDE ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
